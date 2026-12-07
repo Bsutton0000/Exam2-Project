@@ -5,7 +5,7 @@ A funny choose-your-own-adventure story game written in Python. The player takes
 
 ## Live Website
 Play the game directly in your browser here:
-https://github.com/itsthtdev/Exam2-Project/tree/main
+https://github.com/Bsutton0000/Exam2-Project/tree/main
 
 *(Note: Once the page loads, click inside the black terminal box, type your choice, and press Enter.)*
 
